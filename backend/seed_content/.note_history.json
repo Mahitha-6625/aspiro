@@ -1,0 +1,62 @@
+{
+  "SEED-DS201::Binary Search Trees": [
+    "1519baacf2d7d78ea0856cc054448f49c0748accd29ecefd29ac5f28ca1f6714",
+    "5f1c599162461019e97aa36eaed6056c53544a6278ba18dddd6f37f6a7b7df4e"
+  ],
+  "SEED-DS201::Hash Tables: Dictionaries & Sets": [
+    "24314dac53f657a126a8f619517fefa8e1dae396fe2993989931be82f7e7e8d6",
+    "8ced70bea383a89003bbeca9ab5d8d333029e1a23b7b4d04994a97d1badd8cd0"
+  ],
+  "SEED-DS201::Lists, Complexity & Big-O": [
+    "e7dddba4aa596ac28897dd451bb22aa51a552249cf0818f5b106a9ae3cc383d5",
+    "ea44533cc06ea2c46fc260978f2311d121bc34eed3185c23c3790926d0eab87c"
+  ],
+  "SEED-DS201::Recursion & Call Stack": [
+    "27bf0a43069cd22d0070ed23d62e6b7664e82dd4f39103820ada46da98ee05dd",
+    "4ee8c9da13acd41db8ee73b90e51d1f24673d44ea337cb97b85879457a2f9c15"
+  ],
+  "SEED-DS201::Stacks & Queues with deque": [
+    "0e284c2a8bd32e1f37963397ccf8e3bdc4090b7fc3b1ed5ae93548f1a12eebf0",
+    "48e9a6077d4fb725d6d9c4a1c3b37b7bcf2a28d8895a0a2d00ec5e5a63d31097"
+  ],
+  "SEED-PY101::Control Flow & range() Loops": [
+    "bb07a391e94115147559ebb52b583277349346d0bb0d512a7f79608bfa47ea0c",
+    "ee8273fc606436472ff29a8703c6dd28472a1bc62d137823fecaed94be2d2b2b"
+  ],
+  "SEED-PY101::Functions, Return Values & Scope": [
+    "8fe18624b85624c45259eb902346eee915d912cb389f318d49cece76c15b1821",
+    "df07f92363dfcb788e2c0b95479a04d60da80fbd90dca63b792055a727ecab28"
+  ],
+  "SEED-PY101::Lists, Aliasing & Safe Iteration": [
+    "6726a28617c9afa4c8c8e0cf7994b759009e16698539cf97092f4754221f4b95",
+    "aeb1fdd71a4961f8dee936c146766c243fa793da53f534736238cbdc79398bf6"
+  ],
+  "SEED-PY101::Strings & Immutability": [
+    "6b40597880262c7a416cf5b5513ae4ab2e0dc7a3c37ccf346dc1a6fb04b8b2a6",
+    "8d8df6cffef2bdbaf66cbf517c99501721cacf78524777f176d3008c8d1774b1"
+  ],
+  "SEED-PY101::Variables & Numeric Operators": [
+    "35089caac1121857e4eab216bf2d20dcde18f856b0ab1b6171639e4e5d7f0b0d",
+    "dfc87d4e1a8f34ea58297f569510cec9f3f6a4e90751b2d7f9eec83091b43fac"
+  ],
+  "SEED-SQL301::B-Tree Indexing & Optimization": [
+    "1bdffc5f046817d789eddf7a4a9284d2294fd523bcbe3c279d406e147395b862",
+    "9bdef49b6fbc70bf12e5f12dd14c42178c3ed07ebde7c961e068623de025b37a"
+  ],
+  "SEED-SQL301::GROUP BY, Aggregates & HAVING": [
+    "6b10f7463a491127ad9d242c41d98825477e0ed25e6cafb1b8720e35e3637c70",
+    "7d8978dfd4cd2a74148a58f79f447582cbd0e288a2ba895e3f421a6769e0c61c"
+  ],
+  "SEED-SQL301::INNER, LEFT & RIGHT Joins": [
+    "24b4bd00c5ccb022ddac2d85860af55943f24582c25e188c959d9fc1f4e00de7",
+    "ce72210f6f54ce5065bdaa5d14cb7d54e1ea6c043b31aca66d1715a3f2e42732"
+  ],
+  "SEED-SQL301::Relational Keys & Schema Design": [
+    "95b148479f592bbdd38acf357bbe1040da3b8a29ef03a3285161062f4194ccf7",
+    "dd056b196d4afde2cbb99a0a20fc5b16d8f4e0b5d5d0acab85ad79abddb4458d"
+  ],
+  "SEED-SQL301::SELECT, WHERE & ORDER BY": [
+    "907e1dc5a0496b0f6ebf0ad02cd77821afc0a5ce45c669aed1b64a5287192c04",
+    "91394556896bd9bcbac2922a2613e40e7b4480256c9679a70db82632c9b2fcae"
+  ]
+}
